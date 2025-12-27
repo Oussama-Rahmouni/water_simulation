@@ -7,9 +7,8 @@
 body {
   width: 100%;
   height: 100%;
-  font-family: "Test Söhne", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
-  background: #fb7427;
-  color: #fef4b8;
+  font-family: "Test Söhne", "Space Mono", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: hidden;
 }
 
 h1 {
@@ -21,6 +20,126 @@ h1 {
 p {
   font-size: 15px;
   line-height: 1.25;
+}
+
+section {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Water simulation section styles */
+.water-section {
+  background: #fb7427;
+  color: #fef4b8;
+}
+
+.water-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  padding: 2em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 2;
+}
+
+.nav-items {
+  display: flex;
+  align-items: center;
+  gap: 2em;
+}
+
+.nav-items button {
+  outline: none;
+  border: 2px solid #fef4b8;
+  border-radius: 2em;
+  color: #fef4b8;
+  background-color: transparent;
+  font-family: "Test Söhne", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 15px;
+  padding: 0.5em 1em;
+  cursor: pointer;
+}
+
+.water-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100vw;
+  padding: 2em;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  z-index: 2;
+}
+
+.water-footer h1 {
+  width: 40%;
+}
+
+.footer-links {
+  display: flex;
+  gap: 2em;
+}
+
+/* Text explosion section styles */
+.intro,
+.outro {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.intro {
+  background-color: #ebeae4;
+  color: #0f0f0f;
+  padding: 2em;
+}
+
+.outro {
+  background-color: #eb4330;
+  color: #0f0f0f;
+  padding: 2em;
+}
+
+.text-nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  padding: 2em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.text-nav p {
+  text-transform: uppercase;
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 20px;
+  background-color: #0f0f0f;
+  color: #ebeae4;
+}
+
+.sticky {
+  background-color: #0f0f0f;
+  padding: 2em;
+}
+
+.sticky p {
+  color: #0f0f0f;
+}
+
+.char {
+  display: inline-block;
+  position: absolute;
+  pointer-events: none;
+  opacity: 0;
 }
 
 @font-face {
@@ -35,6 +154,22 @@ p {
   font-family: "Test Söhne";
   src: local("Test Söhne"), local("TestSöhne"), url("/fonts/TestSohne-Regular.woff2") format("woff2");
   font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Space Mono";
+  src: url("/fonts/SpaceMono-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Space Mono";
+  src: url("/fonts/SpaceMono-Bold.woff2") format("woff2");
+  font-weight: bold;
   font-style: normal;
   font-display: swap;
 }

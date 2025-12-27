@@ -1,13 +1,13 @@
-import WaterSimulation from "@/components/water-simulation"
-import Navigation from "@/components/navigation"
-import Footer from "@/components/footer"
+import WaterSection from "@/components/water-section"
+import TextExplodeSection from "@/components/text-explode-section"
+import ScriptLoader from "@/components/script-loader"
 
 export default function Home() {
   return (
     <main>
-      <Navigation />
-      <WaterSimulation />
-      <Footer />
+      <ScriptLoader />
+      <WaterSection />
+      <TextExplodeSection />
     </main>
   )
 }

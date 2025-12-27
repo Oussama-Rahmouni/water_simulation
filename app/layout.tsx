@@ -3,8 +3,8 @@ import "./globals.css"
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
-  title: "GentleRain Water Simulation | Soft Horizon",
-  description: "Water simulation with Three.js",
+  title: "Soft Horizon | Interactive Landing Page",
+  description: "Interactive landing page with water simulation and text explosion effects",
     generator: 'v0.dev'
 }
 
