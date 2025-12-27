@@ -4,7 +4,7 @@ void main() {
     vUv = uv;
     gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
 }
-`;
+`
 
 export const simulationFragmentShader = `
 uniform sampler2D textureA;
@@ -61,7 +61,7 @@ void main() {
         (p_right - p_left) / 2.0, 
         (p_up - p_down) / 2.0);
 }
-`;
+`
 
 export const renderVertexShader = `
 varying vec2 vUv;
@@ -69,7 +69,7 @@ void main() {
     vUv = uv;
     gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
 }
-`;
+`
 
 export const renderFragmentShader = `
 uniform sampler2D textureA;
@@ -88,4 +88,5 @@ void main() {
     
     gl_FragColor = color + vec4(specular);
 }
-`;
+`
+
